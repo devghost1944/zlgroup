@@ -1,0 +1,105 @@
+/* RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GRID DE EMPRESAS */
+.empresas {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+/* CARDS */
+.empresas > div {
+    display: flex;
+    flex-direction: column;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 12px;
+    transition: transform 0.3s ease, background 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    will-change: transform;
+}
+
+.empresas > div:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* IMAGENS */
+.empresas img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #1a2a30;
+}
+
+/* TÍTULOS */
+.empresas h4 {
+    margin: 15px 0;
+    color: #00c6ff;
+    font-size: 1.1rem;
+}
+
+/* TEXTOS */
+.empresas p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #ddd;
+    display: -webkit-box;
+    -webkit-line-clamp: 6;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+/* EXPANSÃO NO HOVER (Mantendo lógica original) */
+.viagens:hover .mais {
+    -webkit-line-clamp: unset;
+    overflow: visible;
+}
+
+/* SEÇÃO DE ESTATÍSTICAS */
+.stats {
+    margin-top: 60px;
+    padding: 60px 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.stat h2 {
+    font-size: 48px;
+    color: #00c6ff;
+    margin-bottom: 10px;
+}
+
+.stat p {
+    font-size: 16px;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    .empresas { grid-template-columns: 1fr; }
+    header { padding: 15px 5%; }
+    .stat h2 { font-size: 36px; }
+}
+
+@media (min-width: 1400px) {
+    .empresas { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ECONOMIA DE ENERGIA/PROCESSAMENTO */
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+}

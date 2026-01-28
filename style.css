@@ -1,0 +1,379 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/*Scroll suave*/
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* FUNDO */
+body {
+    color: #fff;
+}
+
+/*Fundo topo*/
+.img-fundo {
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    z-index: -1;
+}
+
+.img-fundo img{
+    height: 180%;
+}
+
+/* HEADER  Menu*/
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+  }
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #00c6ff;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00c6ff;
+}
+
+/* CONTAINER COM EFEITO VIDRO */
+
+.container span{
+    color: #00a3d9;
+}
+
+.container {
+    max-width: 700px;
+    margin: 70px auto;
+    padding: 40px;
+    text-align: center;
+
+    background: rgba(61, 61, 61, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+    border: 1px solid rgba(136, 136, 136, 0.2);
+}
+
+
+/* TEXTOS */
+.container h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+
+}
+
+.container h2 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    color: #363636;
+}
+
+.container p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* BOTÕES */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.primeiro {
+    background: #00c6ff;
+    color: #000;
+}
+
+.primeiro:hover {
+    background: #00a3d9;
+}
+
+.segundo {
+    border: 1px solid #fff;
+    color: #fff;
+}
+
+.segundo:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* BOTÃO WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+    background: #26d466;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.whatsapp img {
+    width: 50px;
+}
+
+.whatsapp:hover {
+    transform: scale(1.1);
+}
+
+/* Sobre a empresa */
+.corpo{
+    color: #000;
+    margin-top: 25%;
+    text-align: center;
+    
+}
+
+.quem-somos{
+    color: #00a3d9;
+}
+
+.missao span{
+    color: #00a3d9;
+    
+}
+
+.grupozl-logo{
+    width: 55%; 
+}
+
+.ceo{
+    box-shadow: 2px 5px 10px 1px #ccc;
+    margin: 10px;
+    border-radius: 10px;
+    width: 90%;
+}
+
+.sobre-ceo{
+    display: flex;
+    margin: 3px 10% ;
+}
+
+/* gallery */
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(160px,1fr));
+    gap:12px;
+    margin: 5% 5% 15px;
+  }
+
+  .gallery-grid img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.04);
+    transition:transform .28s ease;
+  }
+  .gallery-grid img:hover{transform:translateY(-6px)}
+
+/* FORM */
+footer{
+    margin-top: 100px;
+    padding: 20px;
+    background: linear-gradient(135deg, #000000, #0f2027, #203a43, #2c5364);
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+  }
+  
+  form button {
+    padding: 12px;
+    width: 100%;
+    background: #00c6ff;
+    border: none;
+    border-radius: 20px;
+  }
+  
+  /* FOOTER */
+  .fim {
+    margin-top: 40px;
+    text-align: center;
+  }
+  
+  .sociais a {
+    flex-direction: row;
+    text-decoration: none;
+    margin: 0 10px;
+    color: white;
+  }
+
+  .sociais a #fb{
+    position: relative;
+    left: 10px;
+    bottom: 10px;
+    height: 30px;
+  }
+  
+  .sociais a #insta{
+    height: 50px;
+  }
+
+  #sociais a img{
+    transition: transform 0.3s ease;    
+}
+
+.sociais a img:hover{
+    transform: scale(1.2);
+}
+
+.grupozl-logo{
+    width: 40%; 
+}
+
+.ceo{
+    width: 70%;
+}
+
+.sobre-ceo{
+    display: flex;
+    margin:  5%;
+}
+
+/* RESPONSIVO */
+@media (max-width: 1000px) {
+    
+    .textcenter{
+        color: #000;
+    }
+
+    header {
+      flex-direction: row;
+    }
+  
+    .menu-toggle {
+      display: block;
+      position: absolute;
+      right: 20px;
+      top: 20px;
+    }
+
+    .img-fundo img{
+        width: 100%;
+        height: 70%;
+    }
+
+    .segundo{
+        color: #666666;
+        border: 1px solid #555555;
+    }
+    .segundo:hover {
+        background: rgba(185, 185, 185, 0.26);
+    }
+
+    .missao{
+        margin: 2% 0px 0px 0px;
+    }
+
+
+    nav {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 70px;
+      right: 20px;
+      background: #0a313bf6;
+      padding: 15px;
+      border-radius: 15px;
+      width: 200px;
+    }
+  
+    nav.active {
+      display: flex;
+    }
+  
+    nav a {
+      margin: 10px 0;
+      text-align: right;
+    }
+  
+    .container {
+        margin: 230px auto;
+        padding: 25px;
+  
+      }
+
+    .corpo{
+        margin-top: none;
+    }
+
+    .ceo{
+        width: 60%;
+    }
+
+    .grupozl-logo{
+        width: 100%; 
+    }
+    
+    .ceo{
+        width: 70%;
+    }
+    
+    .sobre-ceo{
+        display: block;
+    }
+  }
+
+  @media (min-width: 1360px) AND (max-width: 1700px) {
+    /*Fundo topo*/
+.img-fundo {
+    height: 75.5%;
+}
+
+
+
+  }
+
+  

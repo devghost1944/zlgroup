@@ -1,0 +1,121 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    color: white;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* HEADER  Menu*/
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+.logo{
+    font-size: 20px;
+}
+
+.logo span{
+    color: #00c6ff;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00c6ff;
+    border-bottom: 2px solid ;
+}
+
+main{
+    margin-top: 50px;
+}
+
+
+.empresas {
+    margin-top: 80px;
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+/* CARDS COM ALTURA IGUAL */
+.empresas > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: transform 0.3s ease;
+}
+
+/* IMAGENS RESPONSIVAS */
+.empresas img {
+    width: 100%;
+    max-height: 330px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+
+/* EFEITO VISUAL NO HOVER */
+.empresas > div:hover {
+    transform: translateY(-6px) scale(1.02);
+}
+
+
+
+/* CELULARES MUITO PEQUENOS */
+@media (max-width: 360px) {
+    .empresas p {
+        -webkit-line-clamp: 4;
+        font-size: 13px;
+    }
+
+    .empresas h4 {
+        font-size: 15px;
+    }
+}
+
+/* CELULARES NORMAIS */
+@media (max-width: 600px) {
+    .empresas {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* TABLETS */
+@media (min-width: 601px) and (max-width: 1023px) {
+    .empresas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* LAPTOPS */
+@media (min-width: 1024px) {
+    .empresas {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* TELAS GRANDES / MONITORES */
+
+@media (min-width: 1400px) {
+    .empresas {
+        grid-template-columns: repeat(4, 1fr);
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+}
